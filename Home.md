@@ -1,6 +1,6 @@
 # How to use this template repository
 
-1. [If you are a DT Employee] Get in touch with the Deutsche Telekom OSPO to start the workflow to get a repository for your project.
+1. _[If you are a DT Employee]_ Get in touch with the Deutsche Telekom OSPO to start the workflow to get a repository for your project.
 2. Clone your repository, it will contain the files of this repository.
 3. Update the title of the README.md to your project's title.
 4. Update the "about" section of the README.md to describe your project and add installation, deployment information and documentation.
