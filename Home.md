@@ -1,21 +1,36 @@
 # How to use this template repository
 
-1. _[If you are a DT Employee]_ Get in touch with the Deutsche Telekom **OSPO** to start the workflow to get a repository for your project.
-2. **Clone** your repository, it will contain the files of this repository.
-3. Update the **title** of the **README.md** to your project's title.
-4. Update the **"About"** section of the **README.md** to describe your project and add installation, deployment information and documentation.
-5. In the **GitHub Web Interface**, on the _right side_, update the **"About**" to describe your project.
-6. (Locally) Run `pipx run reuse init` (See https://github.com/telekom/reuse-template#reuse for more info on REUSE) and provide the requested information. 
+_[If you are a DT Employee]_ Get in touch with the Deutsche Telekom **OSPO** to start the workflow to get a repository for your project.
+
+## Prepare Information on GitHub
+
+1. In the **GitHub Web Interface**, on the _right side_, update the **"About**" to describe your project.
+
+## Complete the Readme 
+
+1. **Clone** your repository, it will contain the files of this repository.
+2. Update the **title** of the **README.md** to your project's title.
+3. Update the **"About"** section of the **README.md** to describe your project and add installation, deployment information and documentation.
+
+## Set up the license information
+
+The license information is provided based on the REUSE standard, See https://github.com/telekom/reuse-template#reuse for more info on REUSE.
+
+> In most cases the license for code will be `Apache-2.0` and for assets and documentation `CC-BY-4.0`.    
+> Please talk to the OSPO in case you have not received guidance on license choices for your project yet.
+ 
+1. If not already done, **clone** your repository.
+2. In the cloned directory, run `pipx run reuse init` and provide the requested information. 
   - You can skip the license question, unless you already know the license(s)
   - The internet address of your project will be the GitHub repository URL, unless you have a separate website
   - The name of the maintainer can be "Deutsche Telekom AG" 
   - The e-mail of the maintainer can be "opensource@telekom.de" 
 7. Add your code.
-8. Run `pipx reuse annotate ...` (See https://github.com/telekom/reuse-template#reuse for an example) to add Copyright and license statements to all files.
-   - For the inital run `pipx run reuse annotate -c "Deutsche Telekom AG" -l "<SPDX-LICENSE-ID>" --recursive --skip-existing ./` might be a good choice.
-   - **BEWARE**: Replace the <SPDX-LICENSE-ID> with the appropriate real license ID (see https://spdx.org/licenses/ for options), in most cases that will be `Apache-2.0`.
-   - **BEWARE**: Use the right path! If your assets are under a different license than your code, you might want to do one run on `./src` and one on e.g. `./resources`.
-     - For non-code assets a useful license is `CC-BY-4.0`
+8. Run `pipx reuse annotate ...` to add Copyright and license statements to all files.
+   - See https://github.com/telekom/reuse-template#reuse for an example
+   - To initialize whole directories you can use `pipx run reuse annotate -c "Deutsche Telekom AG" -l "<SPDX-LICENSE-ID>" --recursive --skip-existing ./` 
+   - **BEWARE**: Use the right path, `./` is not always what you need! If your assets are under a different license than your code, you need to perform one run on e.g. `./src` and one on e.g. `./resources`.
+   - **BEWARE**: Replace the <SPDX-LICENSE-ID> with the appropriate real license ID (see https://spdx.org/licenses/ for options), e.g. `Apache-2.0` or `CC-BY-4.0`
 8. Run `pipx run reuse download --all` to make sure license text is placed in the `./LICENSES/` directory.
 9. Run `pipx run reuse lint` to verify the project is REUSE compliant.
 
