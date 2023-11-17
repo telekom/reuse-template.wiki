@@ -31,8 +31,8 @@ The license information is provided based on the REUSE standard, See https://git
 8. Run `pipx reuse annotate ...` to add Copyright and license statements to all files.
    - See https://github.com/telekom/reuse-template#reuse for an example
    - To initialize whole directories you can use `pipx run reuse annotate -c "Deutsche Telekom AG" -l "<SPDX-LICENSE-ID>" --recursive --skip-existing ./` 
-   - **BEWARE**: Use the right path, `./` is not always what you need! If your assets are under a different license than your code, you need to perform one run on e.g. `./src` and one on e.g. `./resources`.
-   - **BEWARE**: Replace the <SPDX-LICENSE-ID> with the appropriate real license ID (see https://spdx.org/licenses/ for options), e.g. `Apache-2.0` or `CC-BY-4.0`
+     - **BEWARE**: Use the right path, `./` is not always what you need! If your assets are under a different license than your code, you need to perform one run on e.g. `./src` and one on e.g. `./resources`.
+     - **BEWARE**: Replace the <SPDX-LICENSE-ID> with the appropriate real license ID (see https://spdx.org/licenses/ for options), e.g. `Apache-2.0` or `CC-BY-4.0`
 8. Run `pipx run reuse download --all` to make sure license text is placed in the `./LICENSES/` directory.
 9. Run `pipx run reuse lint` to verify the project is REUSE compliant.
 
