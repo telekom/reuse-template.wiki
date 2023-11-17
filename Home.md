@@ -11,8 +11,8 @@
    - For the inital run `pipx run reuse annotate -c "Deutsche Telekom AG" -l "<SPDX-LICENSE-ID>" --recursive --skip-existing ./` might be a good choice.
    - **BEWARE**: Replace the <SPDX-LICENSE-ID> with the appropriate real license ID (see https://spdx.org/licenses/ for options), in most cases that will be `Apache-2.0`.
    - **BEWARE**: Use the right path! If your assets are under a different license than your code, you might want to do one run on `./src` and one on e.g. `./resources`.
-8. Run `pipx reuse download --all` to make sure license text is placed in the `./LICENSES/` directory.
-9. Run `pipx reuse lint` to verify the project is REUSE compliant.
+8. Run `pipx run reuse download --all` to make sure license text is placed in the `./LICENSES/` directory.
+9. Run `pipx run reuse lint` to verify the project is REUSE compliant.
 
 # How to keep the repository compliant
 
