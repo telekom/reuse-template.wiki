@@ -11,8 +11,8 @@ _[If you are a DT Employee]_ Get in touch with the Deutsche Telekom **OSPO** to 
 1. **Clone** your repository, it will contain the files of this repository.
 2. Update the **title** of the **README.md** to your project's title.
 3. Update the **"About"** section of the **README.md** to describe your project and add installation, deployment information and documentation.
-  - If you have a readme already prepared you can simply replace this section with your existing content. 
-  - Just make sure to keep the other sections of this template at the bottom of the resulting file! 
+    - If you have a readme already prepared you can simply replace this section with your existing content. 
+    - Just make sure to keep the other sections of this template at the bottom of the resulting file! 
 
 ## Set up the license information
 
