@@ -14,6 +14,11 @@ _[If you are a DT Employee]_ Get in touch with the Deutsche Telekom **OSPO** to 
     - If you have a readme already prepared you can simply replace this section with your existing content. 
     - Just make sure to keep the other sections of this template at the bottom of the resulting file! 
 
+## Add your code 
+
+1. Add your code to the repository, ensuring not to overwrite any existing files. 
+2. Make sure to keep merge your .gitignore with the existing file - it comes with pre-set license information. You can simply append your .gitignore to it.
+
 ## Set up the license information
 
 The license information is provided based on the REUSE standard, See https://github.com/telekom/reuse-template#reuse for more info on REUSE.
