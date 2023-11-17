@@ -5,7 +5,7 @@
 3. Update the **title** of the **README.md** to your project's title.
 4. Update the **"About"** section of the **README.md** to describe your project and add installation, deployment information and documentation.
 5. In the **GitHub Web Interface**, on the _right side_, update the **"About**" to describe your project.
-6. Run `pipx reuse init` (See https://github.com/telekom/reuse-template#reuse for more info on REUSE) and provide the requested information. 
+6. Run `pipx run reuse init` (See https://github.com/telekom/reuse-template#reuse for more info on REUSE) and provide the requested information. 
 7. Add your code.
 8. Run `pipx reuse annotate ...` (See https://github.com/telekom/reuse-template#reuse for an example) to add Copyright and license statements to all files.
    - For the inital run `pipx run reuse annotate -c "Deutsche Telekom AG" -l "<SPDX-LICENSE-ID>" --recursive --skip-existing ./` might be a good choice.
